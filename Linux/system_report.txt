@@ -1,0 +1,39 @@
+============================================
+ SYSTEM HEALTH REPORT — 2026-11-12
+============================================
+
+[CPU INFO]
+12th Gen Intel(R) Core(TM) i5-1230U
+
+[MEMORY USAGE]
+ Used: 546Mi / Total: 7.6Gi (Free: 6.9Gi)
+
+[DISK USAGE]
+ /                    Used: 1.3G   / 1007G  (1%)
+ /init                Used: 3.4M   / 3.8G   (1%)
+ /dev/shm             Used: 0      / 3.9G   (0%)
+ /run                 Used: 532K   / 3.9G   (1%)
+ /run/lock            Used: 0      / 3.9G   (0%)
+ /run/user            Used: 36K    / 3.9G   (1%)
+ /run/credentials/systemd-journald.service Used: 0      / 1.0M   (0%)
+ /run/credentials/systemd-resolved.service Used: 0      / 1.0M   (0%)
+ /run/credentials/getty@tty1.service Used: 0      / 1.0M   (0%)
+ /usr/lib/wsl/drivers Used: 306G   / 476G   (65%)
+ /usr/lib/wsl/lib     Used: 0      / 3.9G   (0%)
+ /mnt/wsl             Used: 4.0K   / 3.9G   (1%)
+ /mnt/wslg/versions.txt Used: 80K    / 3.9G   (1%)
+ /mnt/wslg/doc        Used: 80K    / 3.9G   (1%)
+ /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2 Used: 0      / 3.9G   (0%)
+ /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2 Used: 97M    / 97M    (100%)
+ /mnt/c               Used: 306G   / 476G   (65%)
+
+[TOP 5 PROCESSES BY CPU]
+ /sbin/init             PID:1      CPU:0.1   MEM:0.1
+ /usr/lib/systemd/systemd-udevd PID:103    CPU:0.0   MEM:0.1
+ /usr/bin/python3       PID:183    CPU:0.0   MEM:0.3
+ /usr/bin/python3       PID:268    CPU:0.0   MEM:0.4
+ /usr/lib/systemd/systemd-journald PID:63     CPU:0.0   MEM:0.2
+
+[UPTIME]
+ 11:08:17 up 22 min,  1 user,  load average: 0.04, 0.08, 0.08
+============================================
