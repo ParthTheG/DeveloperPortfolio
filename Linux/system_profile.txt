@@ -12,7 +12,7 @@ CPU(s):                                  12
 Model name:                              12th Gen Intel(R) Core(TM) i5-1230U
 NUMA node0 CPU(s):                       0-11
                total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       519Mi       6.7Gi       4.1Mi       561Mi       7.1Gi
+Mem:           7.6Gi       508Mi       7.0Gi       4.1Mi       218Mi       7.1Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
