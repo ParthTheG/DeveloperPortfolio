@@ -20,7 +20,7 @@ BogoMIPS:                                3379.20
 
 === free -h ===
                total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       558Mi       7.0Gi       4.1Mi       260Mi       7.1Gi
+Mem:           7.6Gi       559Mi       7.0Gi       4.1Mi       261Mi       7.1Gi
 Swap:          2.0Gi          0B       2.0Gi
 
 === df -h ===
