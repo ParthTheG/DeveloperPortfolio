@@ -1,0 +1,24 @@
+==========================================
+        SYSTEM INFORMATION REPORT
+==========================================
+Author: Parth Goel
+Programme: B.Tech CSE (AI & ML)
+Date: Sun Nov 29 13:25:34 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 12th Gen Intel(R) Core(TM) i5-1230U
+CPU Cores: 12
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 567Mi
+
+---------- TOP 3 PROCESSES ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         289  0.0  0.4 123464 32692 ?        Ssl  12:28   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         160  0.0  0.3  44096 29800 ?        Ss   12:28   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          47  0.0  0.2  50648 19776 ?        S<s  12:28   0:00 /usr/lib/systemd/systemd-journald
+
+==========================================
+Report generated successfully.
+==========================================

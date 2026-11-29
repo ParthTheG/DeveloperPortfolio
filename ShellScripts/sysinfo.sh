@@ -1,0 +1,23 @@
+#!/bin/bash
+
+echo "=========================================="
+echo "        SYSTEM INFORMATION REPORT"
+echo "=========================================="
+echo "Author: Parth Goel"
+echo "Programme: B.Tech CSE (AI & ML)"
+echo "Date: $(date)"
+echo ""
+echo "---------- CPU INFORMATION ----------"
+echo "CPU Model: $(lscpu | grep 'Model name' | sed 's/Model name:[[:space:]]*//')"
+echo "CPU Cores: $(nproc)"
+echo ""
+echo "---------- MEMORY INFORMATION ----------"
+echo "Total Memory: $(free -h | awk '/^Mem:/ {print $2}')"
+echo "Used Memory: $(free -h | awk '/^Mem:/ {print $3}')"
+echo ""
+echo "---------- TOP 3 PROCESSES ----------"
+ps aux --sort=-%mem | head -n 4
+echo ""
+echo "=========================================="
+echo "Report generated successfully."
+echo "=========================================="
